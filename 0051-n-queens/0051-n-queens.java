@@ -23,7 +23,7 @@ class Solution {
 
         for (int col = 0; col < n; col++) {
             int d1 = row + col;
-            int d2 = row - col + (n - 1);
+            int d2 = row - col + (n + 1);
 
             if (cols[col] || diag1[d1] || diag2[d2])
                 continue; // attacked
