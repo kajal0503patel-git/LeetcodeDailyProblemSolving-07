@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0189-rotate-array) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
 ## Stack
@@ -449,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1254-number-of-closed-islands) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -459,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3665-twisted-mirror-path-count) |
