@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0056-merge-intervals) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
@@ -522,4 +524,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3934-smallest-unique-subarray) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
