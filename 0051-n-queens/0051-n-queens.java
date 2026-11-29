@@ -7,7 +7,7 @@ class Solution {
 
         boolean[] cols = new boolean[n];
         boolean[] diag1 = new boolean[2 * n + 1]; // "/" diagonals: row + col
-        boolean[] diag2 = new boolean[2 * n - 1]; // "\" diagonals: row - col + (n - 1)
+        boolean[] diag2 = new boolean[2 * n + 1]; // "\" diagonals: row - col + (n - 1)
 
         backtrack(0, n, queenCol, cols, diag1, diag2, result);
         return result;
