@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0136-single-number) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0189-rotate-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0238-product-of-array-except-self) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0125-valid-palindrome) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0344-reverse-string) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0338-counting-bits](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0678-valid-parenthesis-string) |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0076-minimum-window-substring) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0217-contains-duplicate](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
@@ -339,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
 ## Stack
@@ -426,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Combinatorics
@@ -508,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0014-longest-common-prefix) |
+| [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Manacher
 |  |
