@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2747-count-zero-request-servers) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -597,4 +600,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0141-linked-list-cycle) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
