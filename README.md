@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0138-copy-list-with-random-pointer) |
 | [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0328-odd-even-linked-list) |
@@ -632,4 +635,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0023-merge-k-sorted-lists) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
