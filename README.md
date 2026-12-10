@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0856-score-of-parentheses) |
