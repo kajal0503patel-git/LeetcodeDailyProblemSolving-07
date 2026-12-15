@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0412-fizz-buzz) |
 | [0504-base-7](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0504-base-7) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0682-baseball-game) |
