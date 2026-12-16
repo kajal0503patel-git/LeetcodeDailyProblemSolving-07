@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0125-valid-palindrome) |
 | [0140-word-break-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0140-word-break-ii) |
+| [0224-basic-calculator](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0344-reverse-string) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0412-fizz-buzz) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0503-next-greater-element-ii) |
