@@ -360,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0224-basic-calculator) |
+| [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0503-next-greater-element-ii) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
