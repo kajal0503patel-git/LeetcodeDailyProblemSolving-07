@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0503-next-greater-element-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0560-subarray-sum-equals-k) |
+| [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0739-daily-temperatures) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
+| [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0328-odd-even-linked-list) |
+| [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0876-middle-of-the-linked-list) |
 ## Heap (Priority Queue)
 |  |
@@ -600,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
