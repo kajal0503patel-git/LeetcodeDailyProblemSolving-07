@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0503-next-greater-element-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0735-asteroid-collision) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0535-encode-and-decode-tinyurl](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0535-encode-and-decode-tinyurl) |
 | [0560-subarray-sum-equals-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -482,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0023-merge-k-sorted-lists) |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -719,5 +724,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
