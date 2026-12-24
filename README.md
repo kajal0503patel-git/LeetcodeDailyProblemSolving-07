@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0739-daily-temperatures) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1254-number-of-closed-islands](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1357-apply-discount-every-n-orders) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0074-search-a-2d-matrix) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1201-ugly-number-iii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0076-minimum-window-substring) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2747-count-zero-request-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2747-count-zero-request-servers) |
@@ -397,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0560-subarray-sum-equals-k) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2256-minimum-average-difference) |
@@ -487,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0023-merge-k-sorted-lists) |
 | [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -613,11 +618,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0622-design-circular-queue) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0933-number-of-recent-calls](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
 | ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Trie
 |  |
