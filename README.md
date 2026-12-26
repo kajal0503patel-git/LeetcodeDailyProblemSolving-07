@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -548,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -573,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0079-word-search) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1254-number-of-closed-islands) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
