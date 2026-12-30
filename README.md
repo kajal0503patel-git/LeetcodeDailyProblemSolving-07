@@ -454,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1096-brace-expansion-ii) |
@@ -527,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -560,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -589,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0543-diameter-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
