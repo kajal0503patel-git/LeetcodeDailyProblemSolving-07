@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1882-process-tasks-using-servers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2256-minimum-average-difference) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2301-match-substring-after-replacement) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2747-count-zero-request-servers) |
@@ -761,6 +764,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0621-task-scheduler) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## DP on Trees
 |  |
