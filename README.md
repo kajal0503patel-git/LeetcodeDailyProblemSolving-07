@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0278-first-bad-version) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1201-ugly-number-iii](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -778,4 +779,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0543-diameter-of-binary-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kajal0503patel-git/LeetcodeDailyProblemSolving-07/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
